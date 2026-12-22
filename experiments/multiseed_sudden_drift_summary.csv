@@ -1,0 +1,5 @@
+Detector,Average_Alerts,Average_False_Alarms,Detection_Rate,Average_Detection_Delay,Average_Accuracy,Average_F1,Average_Runtime
+ADWIN,1.2,0.0,100.0,31.0,0.96936,0.9694600000000001,4.67714
+DDM,0.0,0.0,0.0,,0.96936,0.9694600000000001,4.67714
+DriftGuard_Hybrid,1.2,0.0,100.0,31.0,0.96936,0.9694600000000001,4.67714
+Page_Hinkley,0.0,0.0,0.0,,0.96936,0.9694600000000001,4.67714

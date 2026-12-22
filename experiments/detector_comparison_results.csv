@@ -1,0 +1,5 @@
+Detector,Total Alert Events,False Alarms Before Drift,Drift Detected,First Detection Record,Detection Delay
+ADWIN,1,0,Yes,5031.0,31.0
+Page_Hinkley,0,0,No,,
+DDM,0,0,No,,
+DriftGuard_Hybrid,1,0,Yes,5031.0,31.0

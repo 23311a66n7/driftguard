@@ -1,0 +1,4 @@
+Scenario,Records,Drift Alerts,Detector Activity,Final Weights
+Sudden Drift,2000,2,"{'ADWIN': 1, 'Page_Hinkley': 1, 'DDM': 0}","{'ADWIN': 0.33774834437086093, 'Page_Hinkley': 0.33774834437086093, 'DDM': 0.3245033112582782}"
+Gradual Drift,2000,2,"{'ADWIN': 1, 'Page_Hinkley': 1, 'DDM': 0}","{'ADWIN': 0.33774834437086093, 'Page_Hinkley': 0.33774834437086093, 'DDM': 0.3245033112582782}"
+Recurring Drift,2000,6,"{'ADWIN': 3, 'Page_Hinkley': 3, 'DDM': 0}","{'ADWIN': 0.3463915749012276, 'Page_Hinkley': 0.34639157490122763, 'DDM': 0.30721685019754486}"

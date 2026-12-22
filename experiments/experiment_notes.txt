@@ -1,0 +1,33 @@
+DRIFTGUARD - EXPERIMENT 1
+
+Experiment:
+Individual and Hybrid Drift Detector Comparison
+
+Dataset:
+Synthetic concept drift dataset
+
+Total records:
+10000
+
+Initial training records:
+1000
+
+Actual drift point:
+5000
+
+Detectors tested:
+1. ADWIN
+2. Page-Hinkley
+3. DDM
+4. DriftGuard Hybrid
+
+Evaluation metrics:
+1. Total alert events
+2. False alarms before drift
+3. Drift detection status
+4. First detection record
+5. Detection delay
+
+Purpose:
+To evaluate the detection behavior of individual
+detectors and the proposed hybrid detector.

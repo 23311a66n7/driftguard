@@ -1,0 +1,5 @@
+Strategy,Accuracy,F1_Score,Adaptation_Actions,Execution_Time_Seconds
+Standard Online Learning,0.973,0.9732,0,4.5324
+Periodic Retraining,0.9561,0.9564,9,4.6428
+ADWIN Adaptation,0.9719,0.972,1,4.2939
+DriftGuard Intelligent Adaptation,0.9719,0.972,1,4.5391

@@ -1,0 +1,17 @@
+Scenario,Detector,Total_Alert_Events,False_Alarms_Before_First_Transition,Drift_Detected,First_Detection_Record,Detection_Delay_From_First_Transition,Accuracy,F1_Score,Execution_Time_Seconds
+sudden_drift,ADWIN,1,0,Yes,5031.0,31.0,0.9711,0.9713,4.5486
+sudden_drift,Page_Hinkley,0,0,No,,,0.9711,0.9713,4.5486
+sudden_drift,DDM,0,0,No,,,0.9711,0.9713,4.5486
+sudden_drift,DriftGuard_Hybrid,1,0,Yes,5031.0,31.0,0.9711,0.9713,4.5486
+gradual_drift,ADWIN,3,0,Yes,4359.0,359.0,0.9133,0.9138,4.752
+gradual_drift,Page_Hinkley,3,0,Yes,4453.0,453.0,0.9133,0.9138,4.752
+gradual_drift,DDM,0,0,No,,,0.9133,0.9138,4.752
+gradual_drift,DriftGuard_Hybrid,6,0,Yes,4359.0,359.0,0.9133,0.9138,4.752
+incremental_drift,ADWIN,1,0,Yes,9927.0,6927.0,0.9758,0.9759,5.3224
+incremental_drift,Page_Hinkley,0,0,No,,,0.9758,0.9759,5.3224
+incremental_drift,DDM,0,0,No,,,0.9758,0.9759,5.3224
+incremental_drift,DriftGuard_Hybrid,1,0,Yes,9927.0,6927.0,0.9758,0.9759,5.3224
+recurring_drift,ADWIN,3,0,Yes,2535.0,35.0,0.9604,0.9603,4.8439
+recurring_drift,Page_Hinkley,0,0,No,,,0.9604,0.9603,4.8439
+recurring_drift,DDM,0,0,No,,,0.9604,0.9603,4.8439
+recurring_drift,DriftGuard_Hybrid,3,0,Yes,2535.0,35.0,0.9604,0.9603,4.8439
